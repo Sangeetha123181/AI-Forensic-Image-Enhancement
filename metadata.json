@@ -1,0 +1,6 @@
+{
+  "name": "Copy of AI Forensic Image Enchacement",
+  "description": "An application to assist forensic experts by generating realistic human facial images from sketches, blurred photos, or textual descriptions using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
